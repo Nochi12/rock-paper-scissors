@@ -1,7 +1,3 @@
-let humanScore = 0;
-let computerScore= 0;
-
-
 function getComputerChoice()
 {
     let random= Math.floor(Math.random() * 3 ) + 1;
@@ -31,9 +27,11 @@ function getHumanChoice()
 } 
 
 
+let humanScore = 0;
+let computerScore= 0;
 
-
-
+function playGame()
+{
 
 function playRound(humanChoice, computerChoice)
 {
@@ -54,7 +52,7 @@ function playRound(humanChoice, computerChoice)
         return ++humanScore, console.log("You Win! Scissor beats Paper");
     }
     else if (humanChoice  ===  "scissor"  && computerChoice === "rock"){
-        return  ++computerScore, sconsole.log("You lose! Rock beats scissor") ;
+        return  ++computerScore, console.log("You lose! Rock beats scissor") ;
     }
     else if(humanChoice  ===  "rock"  && computerChoice === "scissor"){
          return ++humanScore, console.log("You Win! Rock beats scissor") ;
@@ -64,7 +62,6 @@ function playRound(humanChoice, computerChoice)
 
     }
 }
-
 const humanSelection = getHumanChoice();
 const computerSelection = getComputerChoice();
 
@@ -75,3 +72,21 @@ playRound(humanSelection, computerSelection);
 
 console.log("Human Score : ", humanScore)
 console.log("Computer Score : ", computerScore)
+}
+
+playGame()
+playGame()
+playGame()
+playGame()
+playGame()
+
+if(humanScore < computerScore )
+{
+    console.log("Computer Wins")
+}else if (humanScore > computerScore)
+{
+    console.log("Human Wins")
+}else if ( humanScore === computerScore )
+{
+    console.log("Its A Tie");
+}
