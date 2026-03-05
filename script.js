@@ -1,3 +1,10 @@
+let rockBtn = document.querySelector(".rockBtn");
+let paperBtn = document.querySelector(".paperBtn");
+let scissorBtn = document.querySelector(".scissorBtn");
+
+let humanScore = 0;
+let computerScore= 0;
+
 function getComputerChoice()
 {
     let random= Math.floor(Math.random() * 3 ) + 1;
@@ -12,26 +19,26 @@ function getComputerChoice()
   }
 }
 
-
-
 function getHumanChoice()
 {
-    let Choice = prompt(" Enter Rock, Paper or Scissor", " ");
-    let Choices = Choice.toLowerCase();
-     if(Choices  === "rock" || Choices === "paper" || Choices  === "scissor"){
-        return Choices;
-    }else {
-        console.log("Invalid valid input = rock paper scissor");      
-    }
-    
-} 
+rockBtn.addEventListener("click", () => {
+ playRound("rock", getComputerChoice() )
+ 
+});
+
+paperBtn.addEventListener("click", () => {
+   playRound("paper", getComputerChoice() )
+
+});
+
+scissorBtn.addEventListener("click", () => {
+ playRound("scissor", getComputerChoice() )
+
+})
+}
 
 
-let humanScore = 0;
-let computerScore= 0;
 
-function playGame()
-{
 
 function playRound(humanChoice, computerChoice)
 {
@@ -61,24 +68,20 @@ function playRound(humanChoice, computerChoice)
         return console.log("Its a Tie"); 
 
     }
+
+
 }
 const humanSelection = getHumanChoice();
 const computerSelection = getComputerChoice();
 
-console.log("Human : " ,humanSelection);
-console.log("Computer : " ,computerSelection);
-
 playRound(humanSelection, computerSelection);
 
-console.log("Human Score : ", humanScore)
-console.log("Computer Score : ", computerScore)
-}
 
-playGame()
-playGame()
-playGame()
-playGame()
-playGame()
+/*
+for(let i = 0; i < 5; i++)
+{
+    playGame()
+}
 
 if(humanScore < computerScore )
 {
@@ -90,3 +93,5 @@ if(humanScore < computerScore )
 {
     console.log("Its A Tie");
 }
+*/
+
