@@ -7,7 +7,8 @@ let H1 = document.querySelector(".H1");
 let C1 = document.querySelector(".C1");
 let humanScored = document.querySelector(".humanScore");
 let computerScored = document.querySelector(".computerScore");
-
+let winnerContainer = document.querySelector(".winnerContainer");
+let winner = document.querySelector(".winner")
 let humanScore = 0;
 let computerScore= 0;
 
@@ -92,6 +93,21 @@ H1.appendChild(humanScored);
 computerScored.textContent = computerScore;
 C1.appendChild(computerScored);
 
+if(humanScore === 5)
+{
+   winner.textContent = "You Win!! Restart the page to Play again";
+   winnerContainer.appendChild(winner)
+   rockBtn.disabled = true;
+   paperBtn.disabled = true;
+   scissorBtn.disabled = true;
+}else if(computerScore === 5)
+{
+    winner.textContent = "You loose Computer Win! Restart the page to Play again";
+    winnerContainer.appendChild(winner)
+    rockBtn.disabled = true;
+    paperBtn.disabled = true;
+    scissorBtn.disabled = true;
+}
 
 }
 

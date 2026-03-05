@@ -18,7 +18,8 @@
 {
     display: flex;
     justify-items: center;
-    justify-content: space-around;
+    justify-content: center;
+    margin-top: 40px;
 }
 
 .scoreContainer
@@ -31,6 +32,7 @@
 .H1 , .C1
 {
     font-size: 40px;   
+    font-weight: 800;
 }
 
 .humanScore , .computerScore
@@ -39,4 +41,21 @@
 
 }
 
+.result 
+{
+    display: flex;
+    font-size: 20px;
+}
 
+
+.winnerContainer{
+     display: flex;
+    justify-items: center;
+    justify-content: center;
+      margin-top: 40px;
+
+}
+
+.winner{
+    font-size: 30px;
+}
